@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Jewellers | Gold & Silver Jewellery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">RJ</span>
+    <div><h1>Raj Jewellers</h1><p>Gold & Silver Jewellery</p></div>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">शुद्धता • विश्वास • खूबसूरती</p>
+    <h2>आपकी पसंद, हमारी पहचान</h2>
+    <p>शानदार Gold & Silver Jewellery के लिए Raj Jewellers में आपका स्वागत है।</p>
+    <div class="buttons">
+      <a class="btn primary" href="#collection">Collection देखें</a>
+      <a class="btn outline" href="#contact">Inquiry करें</a>
+    </div>
+  </div>
+</section>
+
+<section id="collection" class="section">
+  <div class="section-head">
+    <p class="eyebrow">Our Collection</p>
+    <h2>खास Jewellery Collection</h2>
+    <p>अपनी पसंद की jewellery चुनें और inquiry भेजें।</p>
+  </div>
+  <div class="cards">
+    <article class="card"><div class="jewel">💍</div><h3>Gold Rings</h3><p>Elegant designs for every occasion.</p></article>
+    <article class="card"><div class="jewel">📿</div><h3>Gold Chains</h3><p>Classic और premium chain designs.</p></article>
+    <article class="card"><div class="jewel">👑</div><h3>Bridal Jewellery</h3><p>शादी के खास दिन के लिए शानदार collection.</p></article>
+    <article class="card"><div class="jewel">✨</div><h3>Silver Jewellery</h3><p>Stylish और timeless silver designs.</p></article>
+  </div>
+</section>
+
+<section id="about" class="about section">
+  <div>
+    <p class="eyebrow">About Raj Jewellers</p>
+    <h2>विश्वास के साथ jewellery की खरीदारी</h2>
+    <p>Raj Jewellers में हमारा लक्ष्य है कि आपको खूबसूरत designs, भरोसेमंद service और शानदार shopping experience मिले।</p>
+    <div class="stats">
+      <div><strong>Gold</strong><span>Premium Collection</span></div>
+      <div><strong>Silver</strong><span>Beautiful Designs</span></div>
+      <div><strong>Care</strong><span>Customer First</span></div>
+    </div>
+  </div>
+  <div class="about-box"><span>RJ</span><p>Raj Jewellers</p><small>Gold • Silver • Trust</small></div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="section-head">
+    <p class="eyebrow">Contact Us</p>
+    <h2>अपनी पसंद की jewellery के बारे में पूछें</h2>
+  </div>
+  <div class="contact-grid">
+    <div class="info">
+      <h3>Raj Jewellers</h3>
+      <p>📍 Sunaro Vali Gali, Main Market, Devchara – 243401</p>
+      <p>📞 8865872400 / 9457011418</p>
+      <p>💬 WhatsApp पर सीधे inquiry भेजें</p>
+      <a class="btn whatsapp" href="https://wa.me/918865872400" target="_blank">WhatsApp Inquiry</a>
+    </div>
+    <form onsubmit="sendInquiry(event)">
+      <input id="name" placeholder="आपका नाम" required>
+      <input id="phone" placeholder="मोबाइल नंबर" required>
+      <textarea id="message" rows="5" placeholder="आपको किस jewellery के बारे में जानकारी चाहिए?" required></textarea>
+      <button class="btn primary" type="submit">Inquiry भेजें</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <h3>Raj Jewellers</h3>
+  <p>Gold & Silver Jewellery • © 2026 Raj Jewellers</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
